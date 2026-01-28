@@ -1,0 +1,240 @@
+{
+	"type": "View",
+	"props": {
+		"centerX": 0,
+		"width": 3000,
+		"runtime": "PanelGameWin.js",
+		"height": 1280
+	},
+	"compId": 2,
+	"child": [{
+		"type": "Image",
+		"props": {
+			"top": 0,
+			"skin": "UIRes/Image_scommon_01.png",
+			"right": 0,
+			"left": 0,
+			"bottom": 0
+		},
+		"compId": 34
+	}, {
+		"type": "Image",
+		"props": {
+			"y": 95,
+			"x": 42,
+			"skin": "UIRes/Image_common_01.png"
+		},
+		"compId": 4,
+		"child": [{
+			"type": "Image",
+			"props": {
+				"y": 2.5,
+				"x": -9,
+				"skin": "UIRes/Image_common_02.png"
+			},
+			"compId": 5
+		}, {
+			"type": "Label",
+			"props": {
+				"y": 2.5,
+				"x": 54,
+				"var": "goldTex",
+				"text": "123",
+				"font": "font01"
+			},
+			"compId": 6
+		}]
+	}, {
+		"type": "Box",
+		"props": {
+			"width": 720,
+			"height": 1280,
+			"centerY": 0,
+			"centerX": 0,
+			"anchorY": 0.5,
+			"anchorX": 0.5
+		},
+		"compId": 39,
+		"child": [{
+			"type": "Image",
+			"props": {
+				"x": 137.5,
+				"var": "goldBeiShu",
+				"skin": "UIRes/Image_scommon_04.png",
+				"centerY": -35
+			},
+			"compId": 38,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"y": 202,
+					"x": 182,
+					"skin": "UIRes/Image_shengli_03.png"
+				},
+				"compId": 42
+			}, {
+				"type": "Label",
+				"props": {
+					"y": 319,
+					"x": 232,
+					"var": "rewardGold",
+					"valign": "middle",
+					"text": "123",
+					"font": "font01",
+					"anchorY": 0.5,
+					"anchorX": 0.5,
+					"align": "center"
+				},
+				"compId": 43
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"x": 249,
+				"var": "closeBtn",
+				"skin": "UIRes/Image_common_06.png",
+				"bottom": 214
+			},
+			"compId": 32,
+			"child": [{
+				"type": "Label",
+				"props": {
+					"text": "NEXT",
+					"centerY": 0,
+					"centerX": 0,
+					"fontSize": 45,
+					"color": "#ffffff",
+					"bold": 1,
+					"stroke": 4,
+					"strokeColor": "#58a1e2"
+				},
+				"compId": 33
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"x": 249,
+				"var": "getBtn",
+				"skin": "UIRes/Image_shengli_04.png",
+				"bottom": 357
+			},
+			"compId": 29,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"y": 32.5,
+					"x": 25,
+					"width": 54,
+					"skin": "UIRes/Image_shengli_07.png",
+					"height": 40
+				},
+				"compId": 30
+			}, {
+				"type": "Label",
+				"props": {
+					"text": "X 2",
+					"centerY": 0,
+					"centerX": 30,
+					"fontSize": 60,
+					"color": "#ffffff",
+					"bold": 1,
+					"stroke": 4,
+					"strokeColor": "#27a315"
+				},
+				"compId": 31
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"y": 320,
+				"x": 360,
+				"skin": "UIRes/Image_scommon_02.png",
+				"anchorY": 0.5,
+				"anchorX": 0.5
+			},
+			"compId": 26,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"y": 138,
+					"x": 112,
+					"skin": "UIRes/Image_scommon_03.png"
+				},
+				"compId": 27
+			}, {
+				"type": "Image",
+				"props": {
+					"y": 259,
+					"x": -39.5,
+					"skin": "UIRes/Image_shengli_01.png"
+				},
+				"compId": 28
+			}, {
+				"type": "Image",
+				"props": {
+					"y": 282,
+					"x": 219,
+					"skin": "UIRes/Image_shengli_02.png"
+				},
+				"compId": 41
+			}]
+		}]
+	}],
+	"animations": [{
+		"nodes": [{
+			"target": 39,
+			"keyframes": {
+				"scaleY": [{
+					"value": 0,
+					"tweenMethod": "linearNone",
+					"tween": false,
+					"target": 39,
+					"key": "scaleY",
+					"index": 0
+				}, {
+					"value": 0.5,
+					"tweenMethod": "backOut",
+					"tween": true,
+					"target": 39,
+					"key": "scaleY",
+					"index": 5
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 39,
+					"key": "scaleY",
+					"index": 20
+				}],
+				"scaleX": [{
+					"value": 0,
+					"tweenMethod": "linearNone",
+					"tween": false,
+					"target": 39,
+					"key": "scaleX",
+					"index": 0
+				}, {
+					"value": 0.5,
+					"tweenMethod": "backOut",
+					"tween": true,
+					"target": 39,
+					"key": "scaleX",
+					"index": 5
+				}, {
+					"value": 1,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 39,
+					"key": "scaleX",
+					"index": 20
+				}]
+			}
+		}],
+		"name": "ani1",
+		"id": 1,
+		"frameRate": 24,
+		"action": 1
+	}],
+	"loadList": ["UIRes/Image_scommon_01.png", "UIRes/Image_common_01.png", "UIRes/Image_common_02.png", "UIRes/Image_scommon_04.png", "UIRes/Image_shengli_03.png", "UIRes/Image_common_06.png", "UIRes/Image_shengli_06.png", "UIRes/Image_shengli_04.png", "UIRes/Image_shengli_07.png", "UIRes/Image_shengli_05.png", "UIRes/Image_scommon_02.png", "UIRes/Image_scommon_03.png", "UIRes/Image_shengli_01.png", "UIRes/Image_shengli_02.png"],
+	"loadList3D": []
+}

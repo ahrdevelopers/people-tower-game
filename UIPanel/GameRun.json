@@ -1,0 +1,302 @@
+{
+	"type": "View",
+	"props": {
+		"width": 720,
+		"runtime": "PanelGameRun.js",
+		"height": 1280,
+			"top": 0,
+			"right": 0,
+			"left": 0,
+			"bottom": 0
+	},
+	"compId": 2,
+	"child": [{
+		"type": "Box",
+		"props": {
+			"var": "bj",
+			"top": 0,
+			"right": 0,
+			"left": 0,
+			"bottom": 0
+		},
+		"compId": 20
+	}, {
+		"type": "Image",
+		"props": {
+			"y": 97,
+			"x": 40.5,
+			"skin": "UIRes/Image_common_01.png"
+		},
+		"compId": 4,
+		"child": [{
+			"type": "Image",
+			"props": {
+				"y": -1.5,
+				"x": -9,
+				"skin": "UIRes/Image_common_02.png"
+			},
+			"compId": 5
+		}, {
+			"type": "Label",
+			"props": {
+				"y": 4,
+				"x": 53.5,
+				"var": "goldTex",
+				"text": "123",
+				"scaleY": 0.8,
+				"scaleX": 0.8,
+				"font": "font01"
+			},
+			"compId": 6
+		}]
+	}, {
+		"type": "Image",
+		"props": {
+			"y": 185,
+			"x": 197,
+			"var": "Title01",
+			"skin": "UIRes/Image_common_04.png",
+			"centerX": 0
+		},
+		"compId": 30,
+		"child": [{
+			"type": "Image",
+			"props": {
+				"y": 0,
+				"x": 2,
+				"skin": "UIRes/Image_common_05.png",
+				"scaleX": 1,
+				"name": "bar"
+			},
+			"compId": 40
+		}, {
+			"type": "Image",
+			"props": {
+				"y": -23.5,
+				"x": 253,
+				"skin": "UIRes/Image_common_03.png"
+			},
+			"compId": 39
+		}, {
+			"type": "Image",
+			"props": {
+				"y": -23.5,
+				"x": -62.5,
+				"skin": "UIRes/Image_common_03.png"
+			},
+			"compId": 41
+		}, {
+			"type": "Label",
+			"props": {
+				"valign": "middle",
+				"text": "1",
+				"scaleY": 1,
+				"scaleX": 1,
+				"name": "num1",
+				"font": "font01",
+				"centerY": -12,
+				"centerX": -156,
+				"anchorY": 0.5,
+				"anchorX": 0.5,
+				"align": "center"
+			},
+			"compId": 42
+		}, {
+			"type": "Label",
+			"props": {
+				"valign": "middle",
+				"text": "1",
+				"scaleY": 1,
+				"scaleX": 1,
+				"name": "num2",
+				"font": "font01",
+				"centerY": -13,
+				"centerX": 160,
+				"anchorY": 0.5,
+				"anchorX": 0.5,
+				"align": "center"
+			},
+			"compId": 54
+		}]
+	}, {
+		"type": "Box",
+		"props": {
+			"var": "gamePanel",
+			"top": 0,
+			"right": 0,
+			"left": 0,
+			"bottom": 0
+		},
+		"compId": 55,
+		"child": [{
+			"type": "Image",
+			"props": {
+				"y": 587,
+				"x": 20,
+				"var": "shopBtn",
+				"skin": "UIRes/Image_main_02.png",
+				"centerY": 0
+			},
+			"compId": 26,
+			"child": [{
+				"type": "Label",
+				"props": {
+					"y": 85,
+					"x": 20,
+					"text": "SHOP",
+					"fontSize": 20,
+					"color": "#ffffff",
+					"bold": 1,
+					"stroke": 5
+				},
+				"compId": 27
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"centerX": 0,
+				"var": "StartBtn",
+				"skin": "UIRes/Image_shibai_02.png",
+				"centerY": 340
+			},
+			"compId": 18,
+			"child": [{
+				"type": "Label",
+				"props": {
+					"text": "START",
+					"fontSize": 60,
+					"color": "#ffffff",
+					"bold": 1,
+					"stroke": 5,
+					"centerY": 0,
+					"centerX": 0
+				},
+				"compId": 19
+			}]
+		}, {
+			"type": "Image",
+			"props": {
+				"x": -11111111111111185,
+				"var": "ManJiBtn",
+				"skin": "UIRes/Image_shop_05.png",
+				"centerY": 340
+			},
+			"compId": 57,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"width": 132,
+					"skin": "UIRes/kjmj.png",
+					"height": 37,
+					"centerY": -4,
+					"centerX": 36
+				},
+				"compId": 58
+			}, {
+				"type": "Image",
+				"props": {
+					"y": 33.5,
+					"x": 28,
+					"width": 60,
+					"skin": "UIRes/Image_shibai_07.png",
+					"height": 48
+				},
+				"compId": 59
+			}]
+		}]
+	}, {
+		"type": "Box",
+		"props": {
+			"var": "loadPanel",
+			"top": 0,
+			"right": 0,
+			"mouseEnabled": true,
+			"left": 0,
+			"bottom": 0
+		},
+		"compId": 21,
+		"child": [{
+			"type": "Image",
+			"props": {
+				"y": 0,
+				"centerX": 0,
+				"skin": "UIRes/bg.jpg"
+			},
+			"compId": 56
+		}, {
+			"type": "Image",
+			"props": {
+				"y": 63,
+				"x": 72,
+				"top": 63,
+				"skin": "UIRes/logo.png",
+				"centerX": 0
+			},
+			"compId": 22
+		}, {
+			"type": "Image",
+			"props": {
+				"width": 720,
+				"skin": "UIRes/Image_common_04.png",
+				"centerX": 0,
+				"bottom": 0
+			},
+			"compId": 23,
+			"child": [{
+				"type": "Image",
+				"props": {
+					"x": 0,
+					"width": 720,
+					"skin": "UIRes/Image_common_05.png",
+					"sizeGrid": "0,60,0,50",
+					"scaleX": 1,
+					"centerY": 0,
+					"anchorX": 0
+				},
+				"compId": 24
+			}]
+		}]
+	}],
+	"animations": [{
+		"nodes": [{
+			"target": 24,
+			"keyframes": {
+				"x": [{
+					"value": 0,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 24,
+					"key": "x",
+					"index": 0
+				}],
+				"width": [{
+					"value": 0,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 24,
+					"key": "width",
+					"index": 0
+				}, {
+					"value": 720,
+					"tweenMethod": "linearNone",
+					"tween": true,
+					"target": 24,
+					"key": "width",
+					"index": 60
+				}]
+			}
+		}],
+		"name": "ani2",
+		"id": 2,
+		"frameRate": 24,
+		"action": 2
+	}, {
+		"nodes": [],
+		"name": "ani3",
+		"id": 3,
+		"frameRate": 24,
+		"action": 2
+	}],
+	"loadList": ["UIRes/Image_common_01.png", "UIRes/Image_common_02.png", "UIRes/Image_common_04.png", "UIRes/Image_common_05.png", "UIRes/Image_common_03.png", "UIRes/Image_main_02.png", "UIRes/Image_main_03.png", "UIRes/Image_shibai_02.png", "UIRes/Image_main_07.png", "UIRes/Image_shop_05.png", "UIRes/kjmj.png", "UIRes/Image_shibai_07.png", "UIRes/bg.jpg", "UIRes/logo.png"],
+	"loadList3D": []
+}
